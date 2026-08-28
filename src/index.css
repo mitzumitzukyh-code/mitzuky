@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-void-bg: #07040d;
+    --color-void-card: rgba(18, 12, 33, 0.72);
+    --color-void-border: rgba(168, 85, 247, 0.22);
+    --color-gold-text: #fbbf24;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif, Georgia;
+}
+
+.font-rajdhani {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+/* Custom Gaming Glows */
+.void-glow {
+  box-shadow: 0 0 35px -5px rgba(168, 85, 247, 0.25), 0 0 15px rgba(139, 92, 246, 0.15);
+}
+
+.void-glow-lg {
+  box-shadow: 0 0 60px -10px rgba(168, 85, 247, 0.4), 0 0 25px rgba(192, 132, 252, 0.2);
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px -4px rgba(245, 158, 11, 0.35);
+}
+
+.gold-text-glow {
+  text-shadow: 0 0 16px rgba(251, 191, 36, 0.5), 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.purple-text-glow {
+  text-shadow: 0 0 18px rgba(192, 132, 252, 0.6);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0713;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b1d60;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b21a8;
+}
+
+/* Radial background gradient helper */
+.bg-void-radial {
+  background: radial-gradient(circle at 50% 20%, rgba(112, 26, 179, 0.18) 0%, rgba(20, 10, 40, 0.6) 40%, rgba(7, 4, 13, 0.98) 85%);
+}
+

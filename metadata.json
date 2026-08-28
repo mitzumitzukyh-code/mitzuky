@@ -1,0 +1,8 @@
+{
+  "name": "Remix WoW Gold Tracker - Midnight Expansion",
+  "description": "Panel de control y calculadora de reparto de oro para World of Warcraft Midnight: servicios de élite de Carries \u0026 Boosts, Míticas+, Raids de Silvermoon y terminal de subastas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
